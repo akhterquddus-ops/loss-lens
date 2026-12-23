@@ -49,7 +49,7 @@ Question ─► AI (or offline example matcher) ─► SQL
                                          Audit log
 ```
 
-- **Semantic layer** — business views (`v_feeder_loss_monthly`, `v_inspection_list`, `v_billing_mismatch` …), plain-English utility rules, and 13 worked examples. The same approach raised my previous utility copilot from 12/20 to 23/23 accuracy.
+- **Semantic layer** — business views (`v_feeder_loss_monthly`, `v_inspection_list`, `v_billing_mismatch` …), plain-English utility rules, and 13 worked examples. The same approach helped my previous utility copilot, Utility Data Copilot, answer 27 of 27 evaluation questions.
 - **Self-correction** — if AI-written SQL fails, the error goes back to the model for one retry.
 - **Guardrails** — 8/8 attack attempts blocked in the built-in test (DELETE, DROP, multi-statement injection, file reads, reading API keys, ATTACH, table functions). The database is also opened read-only.
 - **Model-agnostic** — Claude, OpenAI, Gemini, or a fully on-premise local model via Ollama. Utilities can keep customer data inside their own network.
